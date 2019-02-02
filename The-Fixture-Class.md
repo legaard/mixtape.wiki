@@ -1,1 +1,4 @@
 // Documentation
+
+### `fixture.customizations`
+### `customize()`
