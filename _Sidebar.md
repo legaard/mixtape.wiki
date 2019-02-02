@@ -1,5 +1,5 @@
 * [The `Fixture` Class](#the-fixture-class)
-  * [`fixture.customizations`](#fixturecustomization)
+  * [`fixture.customizations`](https://github.com/legaard/fizzy/wiki/The-Fixture-Class#fixturecustomizations)
   * [`customize()`](#customize)
   * [`create()`](#create-1)
   * [`createMany()`](#createmany)
