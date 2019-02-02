@@ -1,4 +1,4 @@
-* [The `Fixture` Class](#the-fixture-class)
+* [The `Fixture` Class](https://github.com/legaard/fizzy/wiki/The-Fixture-Class)
   * [`create()`](https://github.com/legaard/fizzy/wiki/The-Fixture-Class#create)
   * [`createMany()`](https://github.com/legaard/fizzy/wiki/The-Fixture-Class#createmany)
   * [`freeze()`](https://github.com/legaard/fizzy/wiki/The-Fixture-Class#freeze)
