@@ -1,10 +1,10 @@
 // Documentation
 
-### `customize()`
+### `extend()`
 ### `create()`
 ### `createMany()`
 ### `freeze()`
 ### `use()`
 ### `build()`
 ### `reset()`
-### `fixture.customizations`
+### `fixture.extensions`
