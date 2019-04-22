@@ -5,12 +5,12 @@
 * [`use()`](https://github.com/legaard/fizzy/wiki/The-Fixture-Class#use)
 * [`build()`](https://github.com/legaard/fizzy/wiki/The-Fixture-Class#build)
 * [`reset()`](https://github.com/legaard/fizzy/wiki/The-Fixture-Class#reset)
-* [`customize()`](https://github.com/legaard/fizzy/wiki/The-Fixture-Class#customize)
-* [`fixture.customizations`](https://github.com/legaard/fizzy/wiki/The-Fixture-Class#fixturecustomizations)
+* [`extend()`](https://github.com/legaard/fizzy/wiki/The-Fixture-Class#customize)
+* [`extensions`](https://github.com/legaard/fizzy/wiki/The-Fixture-Class#fixturecustomizations)
 
 [The `Builder` Class](#the-builder-class)
 * [`build()`]()
-* [`this.createAlias()`]()
+* [`createAlias()`]()
 
 [The `Customization` Class]()
 * [`customization.builders`]()
