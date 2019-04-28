@@ -1,4 +1,4 @@
-// Documentation
+// Documentation to come
 
 ### `extend()`
 ### `create()`
