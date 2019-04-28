@@ -12,11 +12,12 @@
 * [`build()`]()
 * [`createAlias()`]()
 
-[The `Customization` Class]()
-* [`customization.builders`]()
+[The `Extension` Class]()
+* [`builders`]()
 * [`add()`]()
 * [`remove()`]()
 * [`get()`]()
+* [`merge()`]()
 * [`clear()`]()
 
 [The `TypeComposer` Class]()
