@@ -1,1 +1,1 @@
-Welcome to the fizzy wiki!
+Welcome!
