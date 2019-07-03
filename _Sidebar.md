@@ -14,6 +14,7 @@
 
 [The `Extension` Class]()
 * [`builders`]()
+* [`decorators`]()
 * [`add()`]()
 * [`remove()`]()
 * [`get()`]()
